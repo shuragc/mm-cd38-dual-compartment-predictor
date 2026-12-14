@@ -1,6 +1,7 @@
 # Dual-Compartment Multi-Omics Prediction of Anti-CD38 Efficacy in Multiple Myeloma
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/doi/10.5281%2Fzenodo.25172923.svg)](https://doi.org/10.5281/zenodo.25172923)
 
 Reproducible analysis pipeline, 20 mechanistically anchored dual-compartment gene modules, multi-cohort validation results (`Fig1`–`Fig9`), and standalone clinical decision support tool for predicting **Daratumumab** and **Isatuximab** efficacy and resistance in Multiple Myeloma (MM).
 
@@ -47,6 +48,10 @@ Across **8 independent MM clinical cohorts** + **1 causal perturbation reference
 - **Corresponding Author:** Chao Guo ([guochao@cjfh.org.cn](mailto:guochao@cjfh.org.cn))
 - **Funding:** Not applicable.
 - **Conflict of Interest:** No conflict of interest was reported.
+
+## Citation
+
+> Guo C, Gao Y-y, Li Z-l. *Dual-Compartment Multi-Omics Prediction of Anti-CD38 Efficacy in Multiple Myeloma* (v1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25172923
 
 ## License
 
