@@ -1,0 +1,11 @@
+score,GSE24080_EFS24_AUC,GSE24080_OS24_AUC,GSE24080_abs_OS24_AUC
+Isatuximab_1q_FOXM1_DirectDeath_Axis,0.6767,0.6533,0.6533
+Bench_HighRisk_Prolif,0.67,0.6429,0.6429
+Proliferation_MYC_HighRisk,0.6671,0.637,0.637
+CDC_Complement_Inhibitors,0.5342,0.5524,0.5524
+Tumor_NFkB_Inflammatory_Resistance,0.474,0.5369,0.5369
+CD38_Tumor_Resistance_Index,0.5192,0.5346,0.5346
+Bench_Cheng_NFkB34,0.3858,0.4684,0.5316
+CD38_Target_Positive_Regulators,0.45,0.4713,0.5287
+Gene_CD38,0.5237,0.5238,0.5238
+UPR_ProteinFolding_KYDAR_Resistance,0.5387,0.5031,0.5031

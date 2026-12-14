@@ -1,0 +1,14 @@
+score,NonDara_TD_HR,NonDara_TD_p,TD_Interaction_HR,TD_Interaction_p,TD_IPTW_Int_HR,TD_IPTW_Int_p,Fixed_IPTW_Int_HR,Fixed_IPTW_Int_p
+Gene_CD38,0.938,0.657,3.477,0.00124,3.432,7.12e-4,1.85,0.018
+ADCP_DontEatMe_Checkpoints,1.008,0.958,0.32,0.0107,0.325,5.66e-4,0.756,0.465
+Ratio_CD38_vs_CDC,0.878,0.412,2.749,0.0238,2.704,0.0193,1.75,0.12
+UPR_ProteinFolding_KYDAR_Resistance,1.205,0.214,2.776,0.0726,2.798,0.0538,1.141,0.743
+CDC_Complement_Inhibitors,0.896,0.441,1.483,0.311,1.458,0.5,1.173,0.668
+CD38_Target_Positive_Regulators,0.948,0.73,0.636,0.425,0.653,0.464,0.757,0.552
+Proliferation_MYC_HighRisk,1.97,2.9e-6,1.348,0.489,1.402,0.525,0.834,0.68
+Tumor_NFkB_Inflammatory_Resistance,1.074,0.625,0.725,0.498,0.721,0.313,1.013,0.966
+Bench_HighRisk_Prolif,2.037,5.04e-7,1.31,0.524,1.363,0.556,0.86,0.73
+Isatuximab_1q_FOXM1_DirectDeath_Axis,2.109,5.01e-8,1.288,0.551,1.328,0.6,0.974,0.947
+CD38_Tumor_Resistance_Index,1.104,0.465,0.897,0.807,0.877,0.805,0.839,0.599
+Bench_Cheng_NFkB34,0.858,0.312,0.955,0.917,0.979,0.948,1.398,0.27
+OXPHOS_Mitochondrial_Hypoxia,1.376,0.0149,1.008,0.983,0.955,0.902,0.843,0.586

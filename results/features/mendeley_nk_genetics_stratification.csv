@@ -1,0 +1,6 @@
+genetics,n,mean_CD56dim_Frac,mean_CD56bright_Frac,mean_ADCC_minus_Dysfunc,mean_FCGR3A,mean_ADAM17,mean_NFkB,mean_ZS_Competence
+Healthy_Control,5,0.717,0.148,0.5299,1.2796,0.1369,0.1562,0.752
+del17p,3,0.58,0.202,0.4665,1.0771,0.117,0.1653,0.5
+normal,3,0.432,0.282,0.3742,0.7631,0.0949,0.1766,-0.009
+hyperdiploid,8,0.468,0.306,0.3648,0.6257,0.1802,0.1793,-0.304
+t(11;14),5,0.441,0.317,0.2871,0.3392,0.1573,0.2435,-0.561

@@ -1,0 +1,29 @@
+# Third-party raw & intermediate multi-omics datasets (>7 GB; download via scripts/01* & original public accessions)
+data/
+
+# Internal DAC drafting notes (non-code)
+02_Data_Access_Statements_dbGaP_EGA.md
+
+# Secrets & environment variables
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# R / Python caches
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+.venv/

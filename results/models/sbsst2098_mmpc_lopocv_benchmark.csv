@@ -1,0 +1,8 @@
+model,n_features,n,n_pos,n_neg,lopocv_auc,auc_ci_low,auc_ci_high,lopocv_auprc,lopocv_brier
+SC_Tumor_Pathways_Mean,9,14,6,8,1,1,1,1,0.0341
+SC_Tumor_SubcloneTail_q10_q90,8,14,6,8,0.9792,0.875,1,0.9762,0.0733
+SC_CD38_Regulators_Mean,1,14,6,8,0.7292,0.375,1,0.6631,0.1754
+SC_MultiModal_RNA_plus_ADT,12,14,6,8,0.7292,0.375,1,0.7673,0.2176
+SC_CD38_mRNA_Mean,1,14,6,8,0.6875,0.3333,1,0.8075,0.2347
+SC_CD38_Escape_Tail_ADT,2,14,6,8,0.1667,0,0.5,0.4365,0.3039
+SC_CD38_Protein_ADT_Mean,1,14,6,8,0,0,0,0.2884,0.3502

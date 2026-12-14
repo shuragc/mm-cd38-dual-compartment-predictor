@@ -1,0 +1,747 @@
+{
+  "reference": {
+    "version": "1.0.0",
+    "generated_at": "2026-12-10 14:48:26",
+    "purity_router": {
+      "description": "Delta_Purity = mean(SDC1, CD38, IRF4, XBP1) - mean(S100A8, FCGR3A) on log2 expression scale",
+      "cd138_enriched_ref_median": 2.953,
+      "whole_bm_ref_median": -2.866,
+      "threshold_cd138_min": 0.5,
+      "threshold_whole_bm_max": 0
+    },
+    "trackA_cd138_ref": {
+      "source": "Moffitt syn53254572 CD138+ RNA-seq (n=708 unique patients)",
+      "n": 708,
+      "features": {
+        "CD38_Target_Positive_Regulators": {
+          "mean": 0.5644,
+          "sd": 0.0275,
+          "median": 0.5688,
+          "iqr": 0.0207
+        },
+        "CD38_Target_Negative_Regulators": {
+          "mean": 0.3419,
+          "sd": 0.0329,
+          "median": 0.3408,
+          "iqr": 0.0415
+        },
+        "CDC_Complement_Inhibitors": {
+          "mean": 0.3936,
+          "sd": 0.0638,
+          "median": 0.3838,
+          "iqr": 0.0739
+        },
+        "ADCP_DontEatMe_Checkpoints": {
+          "mean": 0.3784,
+          "sd": 0.0386,
+          "median": 0.3747,
+          "iqr": 0.0458
+        },
+        "UPR_ProteinFolding_KYDAR_Resistance": {
+          "mean": 0.603,
+          "sd": 0.0223,
+          "median": 0.6072,
+          "iqr": 0.0189
+        },
+        "OXPHOS_Mitochondrial_Hypoxia": {
+          "mean": 0.5464,
+          "sd": 0.0377,
+          "median": 0.5552,
+          "iqr": 0.045
+        },
+        "Proliferation_MYC_HighRisk": {
+          "mean": 0.2319,
+          "sd": 0.1111,
+          "median": 0.2243,
+          "iqr": 0.1443
+        },
+        "Tumor_NFkB_Inflammatory_Resistance": {
+          "mean": 0.3504,
+          "sd": 0.064,
+          "median": 0.3582,
+          "iqr": 0.0872
+        },
+        "Isatuximab_1q_FOXM1_DirectDeath_Axis": {
+          "mean": 0.3593,
+          "sd": 0.0725,
+          "median": 0.3503,
+          "iqr": 0.0933
+        },
+        "Gene_CD38": {
+          "mean": 6.9905,
+          "sd": 1.1458,
+          "median": 7.16,
+          "iqr": 1.2641
+        },
+        "Gene_CD47": {
+          "mean": 5.1166,
+          "sd": 1.2016,
+          "median": 5.3509,
+          "iqr": 1.4197
+        },
+        "Gene_BCL2": {
+          "mean": 1.4556,
+          "sd": 1.1946,
+          "median": 1.5165,
+          "iqr": 1.5815
+        },
+        "Gene_PPIA": {
+          "mean": 10.5967,
+          "sd": 1.1784,
+          "median": 10.6214,
+          "iqr": 1.5277
+        }
+      }
+    },
+    "trackB_wholebm_ref": {
+      "source": "IFM2017-03 S-BSST2098 Whole-BM Bulk RNA-seq (n=116 biopsies)",
+      "n": 116,
+      "features": {
+        "NK_CD16_Cytotoxic_ADCC": {
+          "mean": 0.9121,
+          "sd": 0.0942,
+          "median": 0.9283,
+          "iqr": 0.1128
+        },
+        "NK_CD56bright_Dysfunctional_Exhausted": {
+          "mean": 0.656,
+          "sd": 0.0999,
+          "median": 0.6556,
+          "iqr": 0.1392
+        },
+        "Myeloid_Phagocytosis_ADCP_Competent": {
+          "mean": 0.6947,
+          "sd": 0.1228,
+          "median": 0.6944,
+          "iqr": 0.1754
+        },
+        "Myeloid_Inflammatory_Immunosuppressive": {
+          "mean": 0.848,
+          "sd": 0.076,
+          "median": 0.8654,
+          "iqr": 0.0641
+        },
+        "Tcell_Exhaustion_And_CD38_Treg": {
+          "mean": 0.6623,
+          "sd": 0.0839,
+          "median": 0.674,
+          "iqr": 0.1013
+        },
+        "Proliferation_MYC_HighRisk": {
+          "mean": 0.5285,
+          "sd": 0.1351,
+          "median": 0.4906,
+          "iqr": 0.1154
+        },
+        "Gene_NFKB2": {
+          "mean": 6.3398,
+          "sd": 0.9138,
+          "median": 6.5643,
+          "iqr": 1.1724
+        },
+        "Gene_RELB": {
+          "mean": 6.0337,
+          "sd": 0.8973,
+          "median": 6.2237,
+          "iqr": 1.2081
+        },
+        "Gene_CD38": {
+          "mean": 3.4248,
+          "sd": 1.0648,
+          "median": 3.3942,
+          "iqr": 1.5793
+        },
+        "Gene_S100A8": {
+          "mean": 8.6627,
+          "sd": 1.7938,
+          "median": 9.0345,
+          "iqr": 2.3653
+        }
+      }
+    },
+    "trackC_nk_cite_ref": {
+      "source": "IFM2017-03 Full-BM CITE-seq (n=21) & Rotterdam BM NK (n=24)",
+      "NK_pct_CD16hi_CR_mean": 0.613,
+      "NK_pct_CD16hi_NR_mean": 0.282,
+      "NK_pct_CD16hi_cutoff": 0.4,
+      "Rotterdam_ADCC_impaired_cutoff": -0.35
+    }
+  },
+  "validation_summary": [
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "track": "Track C: Dual Tumor+BME",
+      "auroc": 0.9583,
+      "note": "0-param Dual Fusion"
+    },
+    {
+      "cohort": "IFM2017-03 Full-BM NK CD16hi (n=21)",
+      "track": "Track C: NK Surface CD16",
+      "auroc": 0.9273,
+      "note": "FDR=0.0258; LOPOCV 0.873"
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "track": "Track A: CD138+ MMPC",
+      "auroc": 0.8844,
+      "note": "Zero-Shot External (EZH2 q90=0.918)"
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "track": "Track B: Whole-BM BME",
+      "auroc": 0.7847,
+      "note": "Nested CV TrackB Ridge=0.708"
+    },
+    {
+      "cohort": "Rotterdam BM NK ADCC (n=24)",
+      "track": "Track C: NK Transcriptome",
+      "auroc": 0.9474,
+      "note": "CD56dim depletion AUROC=1.000"
+    },
+    {
+      "cohort": "Moffitt FISH 1q21+ Ground-Truth (n=593)",
+      "track": "Track A: 1q+/FOXM1",
+      "auroc": 0.7504,
+      "note": "KDM6A->EZH2 d=+0.94; t(4;14)->CDC d=+0.93"
+    }
+  ],
+  "tier_summary": [
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n": 5,
+      "responders": 4,
+      "resp_rate_pct": 80
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n": 5,
+      "responders": 2,
+      "resp_rate_pct": 40
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n": 4,
+      "responders": 0,
+      "resp_rate_pct": 0
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n": 15,
+      "responders": 10,
+      "resp_rate_pct": 66.7
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n": 22,
+      "responders": 5,
+      "resp_rate_pct": 22.7
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n": 6,
+      "responders": 1,
+      "resp_rate_pct": 16.7
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n": 10,
+      "responders": 9,
+      "resp_rate_pct": 90
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n": 11,
+      "responders": 11,
+      "resp_rate_pct": 100
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n": 7,
+      "responders": 1,
+      "resp_rate_pct": 14.3
+    }
+  ],
+  "sample_patients": [
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A026004",
+      "observed_outcome": "NR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": 0.792,
+      "bme_z": -0.108,
+      "composite_z": 0.342,
+      "sensitivity_0_100": 63.4,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 1,
+      "active_endotypes": "BM NK Surface CD16 Shedding (CD16hi = 38.5% < 40%)",
+      "rescue_guidance": "Severe post-transcriptional Fc-gamma-RIIIa loss (IFM FDR=0.026): prioritize ADAM17 inhibition / CD16-non-cleavable NK therapy / T-cell bispecific (BCMA/GPRC5D) or PI-anchored backbone",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A026007",
+      "observed_outcome": "CR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": 0.758,
+      "bme_z": 0.519,
+      "composite_z": 0.638,
+      "sensitivity_0_100": 73.8,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A026008",
+      "observed_outcome": "CR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": 1.071,
+      "bme_z": 0.495,
+      "composite_z": 0.783,
+      "sensitivity_0_100": 78.3,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A026009",
+      "observed_outcome": "CR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": 0.59,
+      "bme_z": 1.274,
+      "composite_z": 0.932,
+      "sensitivity_0_100": 82.4,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A029001",
+      "observed_outcome": "CR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": 0.268,
+      "bme_z": -0.155,
+      "composite_z": 0.056,
+      "sensitivity_0_100": 52.3,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A035004",
+      "observed_outcome": "NR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": -0.564,
+      "bme_z": 0.179,
+      "composite_z": -0.192,
+      "sensitivity_0_100": 42.4,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 2,
+      "active_endotypes": "BM NK Surface CD16 Shedding (CD16hi = 1.8% < 40%) | Tumor-Intrinsic Escape Program (High NF-kB / ADCP / Low CD38-PosReg)",
+      "rescue_guidance": "Severe post-transcriptional Fc-gamma-RIIIa loss (IFM FDR=0.026): prioritize ADAM17 inhibition / CD16-non-cleavable NK therapy / T-cell bispecific (BCMA/GPRC5D) or PI-anchored backbone ; Dual tumor-intrinsic escape: add PI/epigenetic priming or CD47 co-targeting",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A052009",
+      "observed_outcome": "NR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": -1.164,
+      "bme_z": -0.499,
+      "composite_z": -0.832,
+      "sensitivity_0_100": 20.3,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 2,
+      "active_endotypes": "BM NK Surface CD16 Shedding (CD16hi = 35.0% < 40%) | Tumor-Intrinsic Escape Program (High NF-kB / ADCP / Low CD38-PosReg)",
+      "rescue_guidance": "Severe post-transcriptional Fc-gamma-RIIIa loss (IFM FDR=0.026): prioritize ADAM17 inhibition / CD16-non-cleavable NK therapy / T-cell bispecific (BCMA/GPRC5D) or PI-anchored backbone ; Dual tumor-intrinsic escape: add PI/epigenetic priming or CD47 co-targeting",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Dual CITE-seq (n=14)",
+      "sample_id": "A059001",
+      "observed_outcome": "NR",
+      "routed_track": "TRACK_C_DUAL_CITE_FLOW",
+      "tumor_z": -0.364,
+      "bme_z": -0.86,
+      "composite_z": -0.612,
+      "sensitivity_0_100": 27,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 1,
+      "active_endotypes": "BM NK Surface CD16 Shedding (CD16hi = 31.6% < 40%)",
+      "rescue_guidance": "Severe post-transcriptional Fc-gamma-RIIIa loss (IFM FDR=0.026): prioritize ADAM17 inhibition / CD16-non-cleavable NK therapy / T-cell bispecific (BCMA/GPRC5D) or PI-anchored backbone",
+      "guardrail_note": "Gold-Standard Dual-Compartment CITE/Flow Track active (IFM2017-03 validated AUROC = 0.958)."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "CRP.116",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -5.136,
+      "bme_z": 0.003,
+      "composite_z": 0.003,
+      "sensitivity_0_100": 50.1,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 1,
+      "active_endotypes": "Immunosuppressive Myeloid / cMo Expansion in BME",
+      "rescue_guidance": "Myeloid-skewed inflammatory marrow: verify BM NK CD16% by flow cytometry; consider PI/IMiD-intensified quadruplet or bispecific backup",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "CRP.115",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -2.612,
+      "bme_z": 0.862,
+      "composite_z": 0.862,
+      "sensitivity_0_100": 80.6,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "NRP.114",
+      "observed_outcome": "Non-Responder",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -3.522,
+      "bme_z": 0.326,
+      "composite_z": 0.326,
+      "sensitivity_0_100": 62.8,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "NRP.113",
+      "observed_outcome": "Non-Responder",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -3.266,
+      "bme_z": -0.23,
+      "composite_z": -0.23,
+      "sensitivity_0_100": 40.9,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 1,
+      "active_endotypes": "Depleted Lymphoid Homeostasis (Low Whole-BM NFKB2/RELB)",
+      "rescue_guidance": "Poor lymphoid/T-NK marrow competence: prioritize T-cell/NK-restoring regimen or early MRD-adapted switch",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "NRP.112",
+      "observed_outcome": "Non-Responder",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "delta_purity": 0.362,
+      "tumor_z": -3.613,
+      "composite_z": -3.613,
+      "sensitivity_0_100": 0,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 6,
+      "active_endotypes": "1q21+/FOXM1 Direct-Death Resistance | Epigenetic CD38 Repression (EZH2/PRC2 / KDM6A) | Complement CDC Escape (t(4;14) / CD46-55-59) | Macrophage ADCP Escape (CD47-High) | BCL2 / t(11;14) / UPR-PPIA Endotype | Tumor-Intrinsic NF-kB Survival Activation",
+      "rescue_guidance": "Prioritize Isatuximab (1q+/FOXM1 direct ROS/lysosomal killing), DARA+BTZ (45.2% ex vivo rescue), DARA+Selinexor (50.7%), or HDACi (Panobinostat rho=+0.38) ; Epigenetic priming (ATRA, EZH2i, or HDACi) prior to/with anti-CD38 (KYDAR q90 AUROC=0.918; KDM6A->EZH2 d=+0.94) ; Avoid CDC-reliant monotherapy; combine with PI/IMiD backbone (t(4;14) drives CDC inhibitors d=+0.93) ; Consider CD47/SIRPa macrophage checkpoint co-blockade or T-cell-redirecting combination (ex vivo Dara rho=-0.285) ; Add Venetoclax (BCL2 flips Dara -0.28 -> Ven +0.26 / DARA+VEN +0.34) or PI/IMiD/Selinexor (PPIA flips +0.22 to +0.34); evaluate BM NK ADCC (lowest in t(11;14)) ; Combine with proteasome inhibitor (BTZ/CFZ) to suppress canonical/non-canonical NF-kB escape",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "NRP.111",
+      "observed_outcome": "Non-Responder",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -1.938,
+      "bme_z": 0.884,
+      "composite_z": 0.884,
+      "sensitivity_0_100": 81.2,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "CRP.110",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -4.077,
+      "bme_z": 0.331,
+      "composite_z": 0.331,
+      "sensitivity_0_100": 63,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "IFM2017-03 Whole-BM Bulk (n=43)",
+      "sample_id": "NRP.108",
+      "observed_outcome": "Non-Responder",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -1.733,
+      "bme_z": 0.592,
+      "composite_z": 0.592,
+      "sensitivity_0_100": 72.3,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar02",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": 0.045,
+      "composite_z": 0.045,
+      "sensitivity_0_100": 51.8,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar04",
+      "observed_outcome": "Primary NR",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": -0.488,
+      "composite_z": -0.488,
+      "sensitivity_0_100": 31.3,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 1,
+      "active_endotypes": "1q21+/FOXM1 Direct-Death Resistance",
+      "rescue_guidance": "Prioritize Isatuximab (1q+/FOXM1 direct ROS/lysosomal killing), DARA+BTZ (45.2% ex vivo rescue), DARA+Selinexor (50.7%), or HDACi (Panobinostat rho=+0.38)",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar07",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": 0.317,
+      "composite_z": 0.317,
+      "sensitivity_0_100": 62.4,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar08",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": 0.132,
+      "composite_z": 0.132,
+      "sensitivity_0_100": 55.2,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar10",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": 0.506,
+      "composite_z": 0.506,
+      "sensitivity_0_100": 69.4,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 1,
+      "active_endotypes": "Complement CDC Escape (t(4;14) / CD46-55-59)",
+      "rescue_guidance": "Avoid CDC-reliant monotherapy; combine with PI/IMiD backbone (t(4;14) drives CDC inhibitors d=+0.93)",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar11",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": 0.659,
+      "composite_z": 0.659,
+      "sensitivity_0_100": 74.5,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar12",
+      "observed_outcome": "Responder",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": -0.176,
+      "composite_z": -0.176,
+      "sensitivity_0_100": 43,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 2,
+      "active_endotypes": "Complement CDC Escape (t(4;14) / CD46-55-59) | Tumor-Intrinsic NF-kB Survival Activation",
+      "rescue_guidance": "Avoid CDC-reliant monotherapy; combine with PI/IMiD backbone (t(4;14) drives CDC inhibitors d=+0.93) ; Combine with proteasome inhibitor (BTZ/CFZ) to suppress canonical/non-canonical NF-kB escape",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "KYDAR External Dara-KRd (n=28)",
+      "sample_id": "Kydar14",
+      "observed_outcome": "Primary NR",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "tumor_z": -0.757,
+      "composite_z": -0.757,
+      "sensitivity_0_100": 22.4,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 1,
+      "active_endotypes": "1q21+/FOXM1 Direct-Death Resistance",
+      "rescue_guidance": "Prioritize Isatuximab (1q+/FOXM1 direct ROS/lysosomal killing), DARA+BTZ (45.2% ex vivo rescue), DARA+Selinexor (50.7%), or HDACi (Panobinostat rho=+0.38)",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH03df143c",
+      "observed_outcome": "ExVivo Kill=1.8%",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "delta_purity": 5.751,
+      "tumor_z": -0.387,
+      "composite_z": -0.387,
+      "sensitivity_0_100": 35,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 3,
+      "active_endotypes": "Epigenetic CD38 Repression (EZH2/PRC2 / KDM6A) | Macrophage ADCP Escape (CD47-High) | BCL2 / t(11;14) / UPR-PPIA Endotype",
+      "rescue_guidance": "Epigenetic priming (ATRA, EZH2i, or HDACi) prior to/with anti-CD38 (KYDAR q90 AUROC=0.918; KDM6A->EZH2 d=+0.94) ; Consider CD47/SIRPa macrophage checkpoint co-blockade or T-cell-redirecting combination (ex vivo Dara rho=-0.285) ; Add Venetoclax (BCL2 flips Dara -0.28 -> Ven +0.26 / DARA+VEN +0.34) or PI/IMiD/Selinexor (PPIA flips +0.22 to +0.34); evaluate BM NK ADCC (lowest in t(11;14))",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH08065638",
+      "observed_outcome": "ExVivo Kill=-7.0%",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -0.197,
+      "bme_z": -0.728,
+      "composite_z": -0.728,
+      "sensitivity_0_100": 23.3,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 1,
+      "active_endotypes": "Depleted Lymphoid Homeostasis (Low Whole-BM NFKB2/RELB)",
+      "rescue_guidance": "Poor lymphoid/T-NK marrow competence: prioritize T-cell/NK-restoring regimen or early MRD-adapted switch",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH178132b2",
+      "observed_outcome": "ExVivo Kill=1.8%",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "delta_purity": 4.475,
+      "tumor_z": 0.243,
+      "composite_z": 0.243,
+      "sensitivity_0_100": 59.6,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 4,
+      "active_endotypes": "1q21+/FOXM1 Direct-Death Resistance | Macrophage ADCP Escape (CD47-High) | BCL2 / t(11;14) / UPR-PPIA Endotype | Tumor-Intrinsic NF-kB Survival Activation",
+      "rescue_guidance": "Prioritize Isatuximab (1q+/FOXM1 direct ROS/lysosomal killing), DARA+BTZ (45.2% ex vivo rescue), DARA+Selinexor (50.7%), or HDACi (Panobinostat rho=+0.38) ; Consider CD47/SIRPa macrophage checkpoint co-blockade or T-cell-redirecting combination (ex vivo Dara rho=-0.285) ; Add Venetoclax (BCL2 flips Dara -0.28 -> Ven +0.26 / DARA+VEN +0.34) or PI/IMiD/Selinexor (PPIA flips +0.22 to +0.34); evaluate BM NK ADCC (lowest in t(11;14)) ; Combine with proteasome inhibitor (BTZ/CFZ) to suppress canonical/non-canonical NF-kB escape",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH1831d487",
+      "observed_outcome": "ExVivo Kill=21.1%",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "delta_purity": 4.383,
+      "tumor_z": 0.399,
+      "composite_z": 0.399,
+      "sensitivity_0_100": 65.5,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 0,
+      "active_endotypes": "No Dominant Resistance Endotype Triggered",
+      "rescue_guidance": "Standard frontline anti-CD38 regimen (e.g., Dara-Rd / Dara-VRd / Isa-VRd) expected to perform favorably; monitor MRD",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH1a47e096",
+      "observed_outcome": "ExVivo Kill=3.7%",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "delta_purity": 3.479,
+      "tumor_z": -0.009,
+      "composite_z": -0.009,
+      "sensitivity_0_100": 49.6,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 1,
+      "active_endotypes": "BCL2 / t(11;14) / UPR-PPIA Endotype",
+      "rescue_guidance": "Add Venetoclax (BCL2 flips Dara -0.28 -> Ven +0.26 / DARA+VEN +0.34) or PI/IMiD/Selinexor (PPIA flips +0.22 to +0.34); evaluate BM NK ADCC (lowest in t(11;14))",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH1c1bbfa6",
+      "observed_outcome": "ExVivo Kill=4.1%",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "delta_purity": 1.878,
+      "tumor_z": 0.035,
+      "composite_z": 0.035,
+      "sensitivity_0_100": 51.4,
+      "risk_tier": "Tier 2: Intermediate / Modifiable Sensitivity",
+      "n_endotypes": 2,
+      "active_endotypes": "1q21+/FOXM1 Direct-Death Resistance | BCL2 / t(11;14) / UPR-PPIA Endotype",
+      "rescue_guidance": "Prioritize Isatuximab (1q+/FOXM1 direct ROS/lysosomal killing), DARA+BTZ (45.2% ex vivo rescue), DARA+Selinexor (50.7%), or HDACi (Panobinostat rho=+0.38) ; Add Venetoclax (BCL2 flips Dara -0.28 -> Ven +0.26 / DARA+VEN +0.34) or PI/IMiD/Selinexor (PPIA flips +0.22 to +0.34); evaluate BM NK ADCC (lowest in t(11;14))",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH205f6ffc",
+      "observed_outcome": "ExVivo Kill=17.9%",
+      "routed_track": "TRACK_B_WHOLE_BM",
+      "delta_purity": -0.341,
+      "bme_z": -1.048,
+      "composite_z": -1.048,
+      "sensitivity_0_100": 14.7,
+      "risk_tier": "Tier 3: High Primary Resistance Risk",
+      "n_endotypes": 1,
+      "active_endotypes": "Depleted Lymphoid Homeostasis (Low Whole-BM NFKB2/RELB)",
+      "rescue_guidance": "Poor lymphoid/T-NK marrow competence: prioritize T-cell/NK-restoring regimen or early MRD-adapted switch",
+      "guardrail_note": "Whole-BM Track B active: Lymphoid NFKB2/RELB homeostasis & myeloid inflammation weighted; recommend paired flow/CITE NK CD16 check."
+    },
+    {
+      "cohort": "Moffitt Tri-Modal Ex Vivo Dara (n=54)",
+      "sample_id": "GDH206a17cf",
+      "observed_outcome": "ExVivo Kill=-6.7%",
+      "routed_track": "TRACK_A_CD138_ENRICHED",
+      "delta_purity": 6.193,
+      "tumor_z": 0.562,
+      "composite_z": 0.562,
+      "sensitivity_0_100": 71.3,
+      "risk_tier": "Tier 1: High Predicted Anti-CD38 Sensitivity",
+      "n_endotypes": 1,
+      "active_endotypes": "Epigenetic CD38 Repression (EZH2/PRC2 / KDM6A)",
+      "rescue_guidance": "Epigenetic priming (ATRA, EZH2i, or HDACi) prior to/with anti-CD38 (KYDAR q90 AUROC=0.918; KDM6A->EZH2 d=+0.94)",
+      "guardrail_note": "CD138+ Track A active: Whole-BM NFKB2/RELB positive weights BLOCKED to prevent Simpson's Paradox."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-12-10 14:48:26",
+  "purity_router": {
+    "description": "Delta_Purity = mean(SDC1, CD38, IRF4, XBP1) - mean(S100A8, FCGR3A) on log2 expression scale",
+    "cd138_enriched_ref_median": 2.953,
+    "whole_bm_ref_median": -2.866,
+    "threshold_cd138_min": 0.5,
+    "threshold_whole_bm_max": 0
+  },
+  "trackA_cd138_ref": {
+    "source": "Moffitt syn53254572 CD138+ RNA-seq (n=708 unique patients)",
+    "n": 708,
+    "features": {
+      "CD38_Target_Positive_Regulators": {
+        "mean": 0.5644,
+        "sd": 0.0275,
+        "median": 0.5688,
+        "iqr": 0.0207
+      },
+      "CD38_Target_Negative_Regulators": {
+        "mean": 0.3419,
+        "sd": 0.0329,
+        "median": 0.3408,
+        "iqr": 0.0415
+      },
+      "CDC_Complement_Inhibitors": {
+        "mean": 0.3936,
+        "sd": 0.0638,
+        "median": 0.3838,
+        "iqr": 0.0739
+      },
+      "ADCP_DontEatMe_Checkpoints": {
+        "mean": 0.3784,
+        "sd": 0.0386,
+        "median": 0.3747,
+        "iqr": 0.0458
+      },
+      "UPR_ProteinFolding_KYDAR_Resistance": {
+        "mean": 0.603,
+        "sd": 0.0223,
+        "median": 0.6072,
+        "iqr": 0.0189
+      },
+      "OXPHOS_Mitochondrial_Hypoxia": {
+        "mean": 0.5464,
+        "sd": 0.0377,
+        "median": 0.5552,
+        "iqr": 0.045
+      },
+      "Proliferation_MYC_HighRisk": {
+        "mean": 0.2319,
+        "sd": 0.1111,
+        "median": 0.2243,
+        "iqr": 0.1443
+      },
+      "Tumor_NFkB_Inflammatory_Resistance": {
+        "mean": 0.3504,
+        "sd": 0.064,
+        "median": 0.3582,
+        "iqr": 0.0872
+      },
+      "Isatuximab_1q_FOXM1_DirectDeath_Axis": {
+        "mean": 0.3593,
+        "sd": 0.0725,
+        "median": 0.3503,
+        "iqr": 0.0933
+      },
+      "Gene_CD38": {
+        "mean": 6.9905,
+        "sd": 1.1458,
+        "median": 7.16,
+        "iqr": 1.2641
+      },
+      "Gene_CD47": {
+        "mean": 5.1166,
+        "sd": 1.2016,
+        "median": 5.3509,
+        "iqr": 1.4197
+      },
+      "Gene_BCL2": {
+        "mean": 1.4556,
+        "sd": 1.1946,
+        "median": 1.5165,
+        "iqr": 1.5815
+      },
+      "Gene_PPIA": {
+        "mean": 10.5967,
+        "sd": 1.1784,
+        "median": 10.6214,
+        "iqr": 1.5277
+      }
+    }
+  },
+  "trackB_wholebm_ref": {
+    "source": "IFM2017-03 S-BSST2098 Whole-BM Bulk RNA-seq (n=116 biopsies)",
+    "n": 116,
+    "features": {
+      "NK_CD16_Cytotoxic_ADCC": {
+        "mean": 0.9121,
+        "sd": 0.0942,
+        "median": 0.9283,
+        "iqr": 0.1128
+      },
+      "NK_CD56bright_Dysfunctional_Exhausted": {
+        "mean": 0.656,
+        "sd": 0.0999,
+        "median": 0.6556,
+        "iqr": 0.1392
+      },
+      "Myeloid_Phagocytosis_ADCP_Competent": {
+        "mean": 0.6947,
+        "sd": 0.1228,
+        "median": 0.6944,
+        "iqr": 0.1754
+      },
+      "Myeloid_Inflammatory_Immunosuppressive": {
+        "mean": 0.848,
+        "sd": 0.076,
+        "median": 0.8654,
+        "iqr": 0.0641
+      },
+      "Tcell_Exhaustion_And_CD38_Treg": {
+        "mean": 0.6623,
+        "sd": 0.0839,
+        "median": 0.674,
+        "iqr": 0.1013
+      },
+      "Proliferation_MYC_HighRisk": {
+        "mean": 0.5285,
+        "sd": 0.1351,
+        "median": 0.4906,
+        "iqr": 0.1154
+      },
+      "Gene_NFKB2": {
+        "mean": 6.3398,
+        "sd": 0.9138,
+        "median": 6.5643,
+        "iqr": 1.1724
+      },
+      "Gene_RELB": {
+        "mean": 6.0337,
+        "sd": 0.8973,
+        "median": 6.2237,
+        "iqr": 1.2081
+      },
+      "Gene_CD38": {
+        "mean": 3.4248,
+        "sd": 1.0648,
+        "median": 3.3942,
+        "iqr": 1.5793
+      },
+      "Gene_S100A8": {
+        "mean": 8.6627,
+        "sd": 1.7938,
+        "median": 9.0345,
+        "iqr": 2.3653
+      }
+    }
+  },
+  "trackC_nk_cite_ref": {
+    "source": "IFM2017-03 Full-BM CITE-seq (n=21) & Rotterdam BM NK (n=24)",
+    "NK_pct_CD16hi_CR_mean": 0.613,
+    "NK_pct_CD16hi_NR_mean": 0.282,
+    "NK_pct_CD16hi_cutoff": 0.4,
+    "Rotterdam_ADCC_impaired_cutoff": -0.35
+  }
+}

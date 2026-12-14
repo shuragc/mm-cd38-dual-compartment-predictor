@@ -1,0 +1,22 @@
+{
+  "CD38_Target_Positive_Regulators": ["CD38", "XBP1", "IRF4", "PRDM1", "RARA", "KDM6A", "STAT1", "IRF1", "SDC1", "MZB1"],
+  "CD38_Target_Negative_Regulators": ["EZH2", "SUZ12", "EED", "HDAC1", "HDAC2", "DNMT1", "DNMT3A"],
+  "CDC_Complement_Inhibitors": ["CD46", "CD55", "CD59", "CFH", "CFI"],
+  "ADCP_DontEatMe_Checkpoints": ["CD47", "B2M", "CD24", "HLA-E", "HLA-G"],
+  "UPR_ProteinFolding_KYDAR_Resistance": ["PPIA", "PPIB", "HSP90AA1", "HSP90B1", "HSPA5", "HYOU1", "PDIA4", "PDIA6", "PRDX1", "TXN", "DNAJB9", "DDIT3"],
+  "OXPHOS_Mitochondrial_Hypoxia": ["LDHA", "PKM", "ENO1", "PGK1", "VEGFA", "HIF1A", "BNIP3", "NDUFA4", "COX6C", "ATP5F1E", "UQCRQ", "SOD2"],
+  "Proliferation_MYC_HighRisk": ["MYC", "MKI67", "TOP2A", "BIRC5", "TYMS", "CDK1", "CCNB1", "CCNB2", "AURKA", "RRM2", "PCNA", "MCM6"],
+  "Tumor_NFkB_Inflammatory_Resistance": ["NFKB1", "NFKB2", "REL", "RELA", "RELB", "NFKBIA", "TNFAIP3", "BIRC3", "BCL2A1", "TRAF1", "CCL3", "CCL4"],
+  "Isatuximab_1q_FOXM1_DirectDeath_Axis": ["FOXM1", "NEK2", "UBE2T", "CKS1B", "ANP32E", "MCL1", "ILF2", "PSMD4", "BUB1B", "CENPF"],
+  "NK_CD16_Cytotoxic_ADCC": ["FCGR3A", "GZMB", "PRF1", "NKG7", "GNLY", "FGFBP2", "SPON2", "CX3CR1", "KLRF1", "TYROBP", "FCER1G", "TBX21"],
+  "NK_CD56bright_Dysfunctional_Exhausted": ["NCAM1", "XCL1", "XCL2", "KLRC1", "SELL", "IL7R", "GZMK", "TIGIT", "HAVCR2", "LAG3", "PDCD1", "KLRC2"],
+  "Myeloid_Phagocytosis_ADCP_Competent": ["FCGR1A", "FCGR2A", "FCGR3A", "C1QA", "C1QB", "C1QC", "CD163", "MERTK", "MARCO", "CYBB", "NCF1", "TYROBP"],
+  "Myeloid_Inflammatory_Immunosuppressive": ["S100A8", "S100A9", "S100A12", "IL1B", "TNF", "CXCL8", "PTGS2", "VEGFA", "VCAN", "OLR1", "ARG1", "CD274"],
+  "Tcell_Exhaustion_And_CD38_Treg": ["TOX", "PDCD1", "LAG3", "TIGIT", "HAVCR2", "ENTPD1", "CTLA4", "FOXP3", "IL2RA", "IKZF2", "CD38"],
+  "Causal_CD38_Priming_Up": ["CD38", "PLAC1", "SLC6A9", "INHBE", "GAGE12D", "ASS1", "DUX1", "DUX4", "ALDH1L2", "CHAC1", "SYTL1", "TNFRSF17", "ARHGAP9", "GABRG1", "SLC16A14", "HGF", "CBS", "TRIB3", "BEST1", "PSAT1", "PIP5KL1", "ASNS", "TRPM8", "SNTB1", "PHGDH", "BHLHA15", "ACPP", "CCPG1", "PCK2", "SLC7A11", "INHBC", "CTH", "OCSTAMP", "IRF4", "FUT3", "CBSL", "SESN2", "BCHE", "GPT2", "EDEM1", "PNOC", "LTF", "SLC43A1", "RAB39B", "SHMT2", "ADM2", "ERN1", "GARS", "DERL3", "PRSS1", "DBH"],
+  "Causal_CD38_Priming_Down": ["CTSZ", "DAZL", "NES", "CCNA1", "CXCL10", "PLK2", "MMP13", "L1CAM", "ARL14", "DEFB4A", "SRPX2", "PLGLB2", "IL13RA2", "SDC4", "HOTS", "CD36", "GRHL3", "FCRL4", "DDX60", "MUC3A", "TRIM29", "MT2A", "VCY", "MAP1A", "SLC7A8", "PRAME", "SCNN1G", "PLXNB3", "ZNF705D", "SPTA1", "HSPB8", "KRT12", "ACTN2", "PLEKHG1", "CYP4F12", "DCAF8L1", "LUZP4", "ARAP3", "COL1A1", "TMOD1", "C15orf48", "PCDH1", "GSN", "SH3RF2", "GABARAPL1", "DDX60L", "HK1", "CASZ1", "WFDC5", "OLFM1"],
+  "Causal_CD38_Dependent_Program": ["CD38", "HSPA1B", "IGLL5", "IGLL1", "FAM129A", "CCL5", "PLEK", "PERP", "SAMD9L", "SGK1", "HLA-DRB3", "EPS8", "CCR2", "C1orf21", "C6orf48", "SEMA4A", "HLA-DRB1", "VIM", "CD44", "NUCB2", "CLIC1", "KLF2", "BCAT1", "TNFAIP3", "GAS7", "HLA-DQA1", "C12orf57", "HLA-DRB4", "ELF3", "CD55"],
+  "Bench_Cheng_NFkB34": ["CLEC7A", "CCR7", "TRIM8", "CARD9", "SLC44A2", "MAP3K3", "FLOT1", "TLR2", "BCL10", "NOD2", "ALPK1", "RIPK1", "MAP3K14", "CFLAR", "RELA", "RPS3", "EDN1", "SPHK1", "CD27", "PELI1", "BIRC3", "F2R", "TSPAN6", "CD74", "RHOA", "LAPTM5", "TERF2IP", "PDCD4", "EEF1D", "CD40", "TMEM9B", "BIRC2", "VAPA", "TIFA"],
+  "Bench_Cheng_Bulk8": ["CLEC7A", "CCR7", "TRIM8", "CARD9", "SLC44A2", "MAP3K3", "FLOT1", "TLR2"],
+  "Bench_HighRisk_Prolif": ["CKS1B", "MKI67", "TOP2A", "BIRC5", "TYMS", "CCNB1", "CCNB2", "AURKA", "RRM2", "NEK2", "UBE2T", "PSMD4", "FOXM1", "BUB1B", "CENPF", "ZWINT"]
+}

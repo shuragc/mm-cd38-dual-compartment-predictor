@@ -1,0 +1,23 @@
+model,category,n,n_resp,n_nr,auroc,ci_low,ci_high,auprc,wilcox_p
+Prior_Isatuximab_1q_FOXM1_q90 (neg),Zero-Shot External (0 params),28,21,7,0.8776,0.7076,1,0.9592,0.00199
+ZeroShot_Unified_Tumor_Response,Zero-Shot External (0 params),28,21,7,0.8571,0.6337,1,0.9403,0.00385
+Prior_Proliferation_MYC_q90 (neg),Zero-Shot External (0 params),28,21,7,0.8571,0.5831,1,0.9245,0.00384
+KYDAR_Internal_LOPOCV_SubcloneTail,KYDAR Internal LOPOCV (n=28),28,21,7,0.8571,0.5208,1,0.8937,0.00385
+KYDAR_Internal_LOPOCV_HighRisk_UPR,KYDAR Internal LOPOCV (n=28),28,21,7,0.8503,0.5,1,0.8699,0.00473
+ZeroShot_HighRisk_1q_Prolif_OXPHOS,Zero-Shot External (0 params),28,21,7,0.8367,0.6361,1,0.9387,0.007
+Prior_CD38_NegReg_Epigenetic (neg),Zero-Shot External (0 params),28,21,7,0.8367,0.6097,1,0.9354,0.007
+KYDAR_Internal_LOPOCV_TumorPathways,KYDAR Internal LOPOCV (n=28),28,21,7,0.8299,0.5208,1,0.8849,0.00844
+Transfer_IFM_WholeBM_Bulk_TrackA,Cross-Trial Transfer (IFM->KYDAR),28,21,7,0.8231,0.6463,0.9571,0.9481,0.0101
+Prior_OXPHOS_Hypoxia_q90 (neg),Zero-Shot External (0 params),28,21,7,0.7959,0.5739,0.9697,0.9237,0.0199
+Prior_CD38_PosReg_q90,Zero-Shot External (0 params),28,21,7,0.7075,0.3944,0.9534,0.855,0.113
+Transfer_IFM_MMPC_CD38PosReg_GLM,Cross-Trial Transfer (IFM->KYDAR),28,21,7,0.7075,0.3944,0.9534,0.855,0.113
+Prior_pct_RNA_CD38_low (neg),Zero-Shot External (0 params),28,21,7,0.7007,0.4088,0.9307,0.8749,0.126
+Prior_RNA_CD38_Mean (Baseline),Zero-Shot External (0 params),28,21,7,0.6599,0.3542,0.9062,0.8393,0.228
+Transfer_IFM_MMPC_CD38Mech_Ridge,Cross-Trial Transfer (IFM->KYDAR),28,21,7,0.551,0.2689,0.8112,0.7891,0.717
+ZeroShot_SubcloneTail_CD38_vs_Escape,Zero-Shot External (0 params),28,21,7,0.5374,0.2121,0.8333,0.7623,0.796
+ZeroShot_CD38_Tumor_Sensitivity,Zero-Shot External (0 params),28,21,7,0.5238,0.2379,0.8014,0.79990000000000006,0.876
+KYDAR_Internal_LOPOCV_CD38_Only,KYDAR Internal LOPOCV (n=28),28,21,7,0.5102,0.2245,0.775,0.7438,0.959
+Prior_UPR_PPIA_KYDAR_q90 (neg),Zero-Shot External (0 params),28,21,7,0.4422,0.1994,0.6875,0.734,0.678
+Prior_Bench_Cheng_NFkB34 (neg),Zero-Shot External (0 params),28,21,7,0.3061,0.0766,0.5858,0.7013,0.14
+Transfer_IFM_MMPC_SubcloneTail_Ridge,Cross-Trial Transfer (IFM->KYDAR),28,21,7,0.2177,0.0312,0.447,0.6457,0.0271
+Transfer_IFM_MMPC_Pathways_Ridge,Cross-Trial Transfer (IFM->KYDAR),28,21,7,0.1497,0,0.3769,0.5944,0.00473

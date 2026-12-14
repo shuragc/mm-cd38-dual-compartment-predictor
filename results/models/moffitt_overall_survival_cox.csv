@@ -1,0 +1,13 @@
+axis,OS_HR,OS_p,OS_C
+Isatuximab_1q_FOXM1_DirectDeath_Axis,1.802,1.43e-27,0.659
+Proliferation_MYC_HighRisk,1.719,6.859999999999999e-24,0.655
+Bench_Cheng_NFkB34,0.727,1.67e-9,0.587
+CD38_Target_Negative_Regulators,1.25,8.52e-5,0.583
+CDC_Complement_Inhibitors,1.205,1.8e-4,0.558
+ADCP_DontEatMe_Checkpoints,0.844,6.37e-4,0.566
+OXPHOS_Mitochondrial_Hypoxia,1.185,0.00132,0.549
+CD38_Tumor_Sensitivity_Index,0.879,0.0102,0.537
+UPR_ProteinFolding_KYDAR_Resistance,1.066,0.204,0.502
+Tumor_NFkB_Inflammatory_Resistance,0.94,0.219,0.519
+CD38_Target_Positive_Regulators,0.971,0.543,0.517
+Gene_CD38,0.979,0.675,0.501

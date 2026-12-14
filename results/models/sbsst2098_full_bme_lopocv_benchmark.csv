@@ -1,0 +1,17 @@
+cohort,model,n_features,n_patients,n_pos,n_neg,lopocv_auc,auc_ci_low,auc_ci_high,lopocv_auprc,lopocv_brier
+Dual_MMPC_BME_14pt,Dual14_ZeroShot_Tumor_plus_BME,6,14,6,8,0.9583,0.8182,1,0.9484,NA
+Dual_MMPC_BME_14pt,Dual14_Tumor_Subclone_Only,8,14,6,8,0.9375,0.7576,1,0.9306,0.116
+Dual_MMPC_BME_14pt,Dual14_ZeroShot_BME_Only,3,14,6,8,0.9375,0.75,1,0.9444,NA
+Dual_MMPC_BME_14pt,Dual14_ZeroShot_Tumor_Only,3,14,6,8,0.8958,0.6444,1,0.8179,NA
+Dual_MMPC_BME_14pt,Dual14_Combined_Tumor_BME,18,14,6,8,0.7708,0.4538,1,0.7752,0.2087
+Dual_MMPC_BME_14pt,Dual14_BME_Immune_Only,10,14,6,8,0.6042,0.2889,0.9,0.5354,0.29
+Full_BME_21pt,BME_NK_pct_CD16hi_Only,1,21,11,10,0.8727,0.6888,1,0.896,0.1532
+Full_BME_21pt,BME_ZeroShot_Competence,5,21,11,10,0.8364,0.5999,1,0.8256,NA
+Full_BME_21pt,BME_NK_CD16_ADT_Only,1,21,11,10,0.8273,0.5998,1,0.8673,0.1648
+Full_BME_21pt,BME_NK_RNA_plus_ADT,6,21,11,10,0.6,0.3454,0.8455,0.6984,0.259
+Full_BME_21pt,BME_Full_Ecosystem_ENet,18,21,11,10,0.5818,0.3061,0.8274,0.6961,0.2636
+Full_BME_21pt,BME_CLR_Composition,8,21,11,10,0.1636,0.0182,0.3637,0.3865,0.2883
+Full_BME_21pt,BME_Full_Ecosystem_Ridge,18,21,11,10,0.1182,0,0.3269,0.3722,0.2829
+Full_BME_21pt,BME_Myeloid_RNA_plus_ADT,6,21,11,10,0,0,0,0.3487,0.3257
+Full_BME_21pt,BME_Tcell_RNA_plus_ADT,8,21,11,10,0,0,0,0.3487,0.3123
+Full_BME_21pt,BME_PanImmune_NFkB_Axis,8,21,11,10,0,0,0,0.3487,0.2784

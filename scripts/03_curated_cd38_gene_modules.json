@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "created": "2026-12-09",
+    "description": "Literature-curated dual-compartment (CD138+ Tumor & CD138- Bone Marrow Microenvironment) gene modules for predicting anti-CD38 mAb (Daratumumab / Isatuximab) efficacy and resistance in Multiple Myeloma.",
+    "usage": "Plug directly into UCell / AUCell / GSVA / ssGSEA / decoupler for platform-invariant feature extraction across scRNA-seq and bulk RNA-seq."
+  },
+  "tumor_intrinsic_modules": {
+    "CD38_Target_Positive_Regulators": {
+      "expected_direction_with_response": "positive",
+      "evidence_sources": ["GSE181277 (Wiita Lab)", "MMRF CoMMpass", "Nijhof Blood 2016"],
+      "genes": ["CD38", "XBP1", "IRF4", "PRDM1", "RARA", "KDM6A", "STAT1", "IRF1", "SDC1", "MZB1"]
+    },
+    "CD38_Target_Negative_Regulators": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["GSE181277 (Wiita Lab)", "Liu Blood 2019 (KDM6A/EZH2)"],
+      "genes": ["EZH2", "SUZ12", "EED", "HDAC1", "HDAC2", "DNMT1", "DNMT3A"]
+    },
+    "CDC_Complement_Inhibitors": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["Nijhof Blood 2016 (GEN501/SIRIUS)"],
+      "genes": ["CD46", "CD55", "CD59", "CFH", "CFI"]
+    },
+    "ADCP_DontEatMe_Checkpoints": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["Anti-CD38 ADCP resistance literature"],
+      "genes": ["CD47", "B2M", "CD24", "HLA-E", "HLA-G"]
+    },
+    "UPR_ProteinFolding_KYDAR_Resistance": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["GSE161195 (Cohen/Amit Nat Med 2021 KYDAR Dara-KRd)"],
+      "genes": ["PPIA", "PPIB", "HSP90AA1", "HSP90B1", "HSPA5", "HYOU1", "PDIA4", "PDIA6", "PRDX1", "TXN", "DNAJB9", "DDIT3"]
+    },
+    "OXPHOS_Mitochondrial_Hypoxia": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["GSE161195 (KYDAR)", "RRMM metabolic resistance"],
+      "genes": ["LDHA", "PKM", "ENO1", "PGK1", "VEGFA", "HIF1A", "BNIP3", "NDUFA4", "COX6C", "ATP5F1E", "UQCRQ", "SOD2"]
+    },
+    "Proliferation_MYC_HighRisk": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["GSE305971 (MM Blueprint Nat Genet 2026)", "Maura Nat Cancer 2023"],
+      "genes": ["MYC", "MKI67", "TOP2A", "BIRC5", "TYMS", "CDK1", "CCNB1", "CCNB2", "AURKA", "RRM2", "PCNA", "MCM6"]
+    },
+    "Tumor_NFkB_Inflammatory_Resistance": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["EGAS00001008201 / S-BSST2098 (Cheng/Manier Biomarker Res 2026 IFM2017-03)"],
+      "genes": ["NFKB1", "NFKB2", "REL", "RELA", "RELB", "NFKBIA", "TNFAIP3", "BIRC3", "BCL2A1", "TRAF1", "CCL3", "CCL4"]
+    },
+    "Isatuximab_1q_FOXM1_DirectDeath_Axis": {
+      "expected_direction_with_response": "context_specific_isatuximab",
+      "evidence_sources": ["GSE279782 (Haematologica 2025/2026 1q+ MM)"],
+      "genes": ["FOXM1", "NEK2", "UBE2T", "CKS1B", "ANP32E", "MCL1", "ILF2", "PSMD4", "BUB1B", "CENPF"]
+    }
+  },
+  "microenvironment_bme_modules": {
+    "NK_CD16_Cytotoxic_ADCC": {
+      "expected_direction_with_response": "positive",
+      "evidence_sources": ["Mendeley 10.17632/vgcn99jrdh.1 (Korst/Tahri Blood 2025 CASSIOPEIA)", "S-BSST2098"],
+      "genes": ["FCGR3A", "GZMB", "PRF1", "NKG7", "GNLY", "FGFBP2", "SPON2", "CX3CR1", "KLRF1", "TYROBP", "FCER1G", "TBX21"]
+    },
+    "NK_CD56bright_Dysfunctional_Exhausted": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["Mendeley 10.17632/vgcn99jrdh.1 (Korst/Tahri Blood 2025)", "MMRF Immune Atlas"],
+      "genes": ["NCAM1", "XCL1", "XCL2", "KLRC1", "SELL", "IL7R", "GZMK", "TIGIT", "HAVCR2", "LAG3", "PDCD1", "KLRC2"]
+    },
+    "Myeloid_Phagocytosis_ADCP_Competent": {
+      "expected_direction_with_response": "positive",
+      "evidence_sources": ["S-BSST2098 (Cheng/Manier 2026)", "MMRF Immune Atlas"],
+      "genes": ["FCGR1A", "FCGR2A", "FCGR3A", "C1QA", "C1QB", "C1QC", "CD163", "MERTK", "MARCO", "CYBB", "NCF1", "TYROBP"]
+    },
+    "Myeloid_Inflammatory_Immunosuppressive": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["S-BSST2098 (IFM2017-03)", "HRA017125"],
+      "genes": ["S100A8", "S100A9", "S100A12", "IL1B", "TNF", "CXCL8", "PTGS2", "VEGFA", "VCAN", "OLR1", "ARG1", "CD274"]
+    },
+    "Tcell_Exhaustion_And_CD38_Treg": {
+      "expected_direction_with_response": "negative",
+      "evidence_sources": ["Maura Nat Cancer 2023 (MANHATTAN)", "MMRF Immune Atlas", "Krejcik Blood 2016"],
+      "genes": ["TOX", "PDCD1", "LAG3", "TIGIT", "HAVCR2", "ENTPD1", "CTLA4", "FOXP3", "IL2RA", "IKZF2", "CD38"]
+    }
+  }
+}
